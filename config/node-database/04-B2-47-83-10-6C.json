@@ -8,7 +8,7 @@
     "lon": 23.042365
   },
   "provisioning": {
-    "last_provisioned": "2026-11-17T22:24:09.105Z",
+    "last_provisioned": "2026-11-30T08:27:40.946Z",
     "method": "node",
     "running_fw": "v1.2.8",
     "carrier": "lte"
