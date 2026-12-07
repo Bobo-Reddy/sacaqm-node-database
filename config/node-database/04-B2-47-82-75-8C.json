@@ -45,7 +45,7 @@
     "fw": "v1.3.2",
     "reset_reason": "task watchdog",
     "uptime_s": 34,
-    "node_time": 1796644096,
+    "node_time": 1796644319,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -55,7 +55,7 @@
       "sensor": "learning kept"
     },
     "config_read": {
-      "at": 1796644096,
+      "at": 1796644319,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -68,10 +68,10 @@
       "plmn": "655-01",
       "band": 3,
       "cell": 59607316,
-      "rsrp": -95,
+      "rsrp": -94,
       "rsrq": -9,
-      "sinr": 20
+      "sinr": 17
     },
-    "received_at": "2026-12-07T11:49:33.332Z"
+    "received_at": "2026-12-07T11:53:16.634Z"
   }
 }
