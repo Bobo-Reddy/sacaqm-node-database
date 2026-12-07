@@ -38,7 +38,7 @@
     "fw": "v1.3.2",
     "reset_reason": "power on",
     "uptime_s": 34,
-    "node_time": 1796639586,
+    "node_time": 1796639738,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -48,7 +48,7 @@
       "sensor": "full reset"
     },
     "config_read": {
-      "at": 1796639586,
+      "at": 1796639738,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -61,10 +61,10 @@
       "plmn": "655-01",
       "band": 3,
       "cell": 59607316,
-      "rsrp": -99,
+      "rsrp": -97,
       "rsrq": -8,
-      "sinr": 18
+      "sinr": 20
     },
-    "received_at": "2026-12-07T10:33:08.261Z"
+    "received_at": "2026-12-07T10:35:39.961Z"
   }
 }
