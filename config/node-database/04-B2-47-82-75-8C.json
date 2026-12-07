@@ -45,17 +45,17 @@
     "fw": "v1.3.2",
     "reset_reason": "task watchdog",
     "uptime_s": 34,
-    "node_time": 1796642464,
+    "node_time": 1796644096,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 0,
-    "free_heap": 190368,
+    "free_heap": 190220,
     "boot": {
       "sensor": "learning kept"
     },
     "config_read": {
-      "at": 1796642464,
+      "at": 1796644096,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -68,10 +68,10 @@
       "plmn": "655-01",
       "band": 3,
       "cell": 59607316,
-      "rsrp": -96,
+      "rsrp": -95,
       "rsrq": -9,
-      "sinr": 19
+      "sinr": 20
     },
-    "received_at": "2026-12-07T11:22:20.229Z"
+    "received_at": "2026-12-07T11:49:33.332Z"
   }
 }
