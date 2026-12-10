@@ -34,9 +34,9 @@
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "watchdog",
-    "uptime_s": 137689,
-    "node_time": 1796926840,
-    "uploads_ok": 430,
+    "uptime_s": 138108,
+    "node_time": 1796927259,
+    "uploads_ok": 431,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 0,
@@ -46,11 +46,11 @@
       "voc": "put back, 63 min old"
     },
     "gaps": {
-      "count": 34,
-      "min_s": 320,
-      "max_s": 320
+      "count": 1,
+      "min_s": 419,
+      "max_s": 419
     },
-    "last_upload_at": 1796926840,
+    "last_upload_at": 1796927258,
     "config_read": {
       "at": 1796926520,
       "ok": true,
@@ -68,9 +68,9 @@
       "band": 1,
       "cell": 59607317,
       "rsrp": -107,
-      "rsrq": -8,
-      "sinr": 15
+      "rsrq": -10,
+      "sinr": 13
     },
-    "received_at": "2026-12-10T18:20:42.074Z"
+    "received_at": "2026-12-10T18:27:40.863Z"
   }
 }
