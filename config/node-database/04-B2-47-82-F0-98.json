@@ -35,7 +35,7 @@
     "fw": "v1.3.2",
     "reset_reason": "task watchdog",
     "uptime_s": 33,
-    "node_time": 1797041073,
+    "node_time": 1797041271,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -45,7 +45,7 @@
       "sensor": "full reset"
     },
     "config_read": {
-      "at": 1797041073,
+      "at": 1797041271,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -56,12 +56,12 @@
     "cell": {
       "rat": "LTE",
       "plmn": "655-01",
-      "band": 3,
-      "cell": 59607316,
-      "rsrp": -97,
-      "rsrq": -8,
-      "sinr": 21
+      "band": 1,
+      "cell": 59607317,
+      "rsrp": -108,
+      "rsrq": -7,
+      "sinr": 15
     },
-    "received_at": "2026-12-12T01:50:08.432Z"
+    "received_at": "2026-12-12T01:53:38.123Z"
   }
 }
