@@ -143,44 +143,35 @@
   },
   "status": {
     "fw": "v1.3.2",
-    "reset_reason": "power on",
-    "uptime_s": 412618,
-    "node_time": 1797061457,
-    "uploads_ok": 1280,
+    "reset_reason": "task watchdog",
+    "uptime_s": 34,
+    "node_time": 1797069706,
+    "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 0,
-    "free_heap": 189484,
+    "free_heap": 190256,
     "boot": {
-      "sensor": "full reset",
-      "voc": "put back, 27 min old"
+      "sensor": "learning kept"
     },
-    "gaps": {
-      "count": 34,
-      "min_s": 320,
-      "max_s": 320
-    },
-    "last_upload_at": 1797061457,
     "config_read": {
-      "at": 1797061138,
+      "at": 1797069706,
       "ok": true,
       "http": 200,
       "via": "worker"
     },
     "sensor": {
-      "present": true,
-      "status": "0x00000000",
-      "problems": ""
+      "present": true
     },
     "cell": {
       "rat": "LTE",
       "plmn": "655-01",
-      "band": 28,
-      "cell": 59607323,
-      "rsrp": -85,
+      "band": 8,
+      "cell": 59607377,
+      "rsrp": -86,
       "rsrq": -7,
-      "sinr": 17
+      "sinr": 16
     },
-    "received_at": "2026-12-12T07:44:19.788Z"
+    "received_at": "2026-12-12T10:24:28.887Z"
   }
 }
