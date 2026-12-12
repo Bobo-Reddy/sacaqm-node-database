@@ -11,7 +11,7 @@
     "lon": 28.019999
   },
   "provisioning": {
-    "last_provisioned": "2026-11-17T05:46:43.950Z",
+    "last_provisioned": "2026-12-12T05:42:26.117Z",
     "method": "node",
     "running_fw": "v1.2.8",
     "carrier": "wifi"
