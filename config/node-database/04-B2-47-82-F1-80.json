@@ -14,9 +14,9 @@
     "carrier": "lte"
   },
   "lte": {
-    "lock_state": "applied",
-    "bands_applied": "8,28",
-    "rat_applied": "lte",
+    "lock_state": "reverted: no uploads with the lock on",
+    "bands_applied": "auto",
+    "rat_applied": "auto",
     "survey_id": "mw3j4cr101zb",
     "survey_id_done": "mw3j4cr101zb",
     "survey_suggest": "8,28",
@@ -28,11 +28,12 @@
     "lock_id": "mw3jfaa6jxkz",
     "lock_id_applied": "mw3jfaa6jxkz",
     "lock_event": {
-      "event": "applied",
+      "event": "reverted",
       "bands": "8,28",
       "rat": "lte",
-      "up": 58,
-      "at": 1795188412
+      "reason": "no uploads with the lock on",
+      "up": 40585,
+      "at": 1797286931
     },
     "survey": {
       "id": "mw3j4cr101zb",
@@ -143,43 +144,52 @@
   },
   "status": {
     "fw": "v1.3.2",
-    "reset_reason": "task watchdog",
-    "uptime_s": 32935,
-    "node_time": 1797279281,
-    "uploads_ok": 89,
+    "reset_reason": "software restart",
+    "uptime_s": 32,
+    "node_time": 1797286966,
+    "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
-    "recoveries": 0,
-    "free_heap": 189604,
+    "recoveries": 1,
+    "free_heap": 190004,
     "boot": {
       "sensor": "learning kept"
     },
-    "gaps": {
-      "count": 31,
-      "min_s": 320,
-      "max_s": 944
-    },
-    "last_upload_at": 1797279281,
     "config_read": {
-      "at": 1797278956,
-      "ok": true,
-      "http": 200,
-      "via": "worker"
+      "ok": false,
+      "http": 0,
+      "via": ""
     },
     "sensor": {
-      "present": true,
-      "status": "0x00000000",
-      "problems": ""
+      "present": true
     },
     "cell": {
       "rat": "LTE",
       "plmn": "655-01",
-      "band": 28,
-      "cell": 59607323,
-      "rsrp": -84,
-      "rsrq": -6,
-      "sinr": 19
+      "band": 3,
+      "cell": 59607316,
+      "rsrp": -96,
+      "rsrq": -7,
+      "sinr": 21
     },
-    "received_at": "2026-12-14T20:43:36.448Z"
+    "received_at": "2026-12-14T22:51:41.711Z"
+  },
+  "last_recovery": {
+    "reason": "link",
+    "up": 40585,
+    "at": 1797286931,
+    "streak": 4,
+    "last_code": 720,
+    "last_code_name": "",
+    "carrier": "lte",
+    "rat": "LTE",
+    "plmn": "655-01",
+    "band": 28,
+    "cell": 59607323,
+    "pci": 32,
+    "earfcn": 9360,
+    "rsrp": -83,
+    "rsrq": -7,
+    "sinr": 20
   }
 }
