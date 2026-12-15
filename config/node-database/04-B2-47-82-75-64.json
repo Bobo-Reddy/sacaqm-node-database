@@ -1,6 +1,6 @@
 {
   "mac": "04:B2:47:82:75:64",
-  "description": "LTE 9/9",
+  "description": "Mamba Cement Packing Room",
   "indoor_outdoor": "1",
   "link": "lte",
   "wifi": {
@@ -8,8 +8,8 @@
     "username": "2454323"
   },
   "gps": {
-    "lat": -26.191524,
-    "lon": 28.031167
+    "lat": -24.985492,
+    "lon": 27.544676
   },
   "provisioning": {
     "last_provisioned": "2026-11-20T15:32:32.699Z",
