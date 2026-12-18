@@ -34,9 +34,9 @@
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "software restart",
-    "uptime_s": 6573,
-    "node_time": 1797553314,
-    "uploads_ok": 12,
+    "uptime_s": 15683,
+    "node_time": 1797562424,
+    "uploads_ok": 34,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 1,
@@ -45,13 +45,13 @@
       "sensor": "learning kept"
     },
     "gaps": {
-      "count": 7,
+      "count": 22,
       "min_s": 320,
-      "max_s": 901
+      "max_s": 874
     },
-    "last_upload_at": 1797553314,
+    "last_upload_at": 1797562423,
     "config_read": {
-      "at": 1797552409,
+      "at": 1797562424,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -64,13 +64,13 @@
     "cell": {
       "rat": "LTE",
       "plmn": "655-01",
-      "band": 1,
-      "cell": 59607317,
-      "rsrp": -104,
-      "rsrq": -7,
-      "sinr": 18
+      "band": 3,
+      "cell": 59607316,
+      "rsrp": -96,
+      "rsrq": -9,
+      "sinr": 17
     },
-    "received_at": "2026-12-18T00:21:57.112Z"
+    "received_at": "2026-12-18T02:53:47.408Z"
   },
   "last_recovery": {
     "reason": "link",
