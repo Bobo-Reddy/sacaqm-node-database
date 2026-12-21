@@ -29,13 +29,13 @@
   "co2_asc": {
     "stored": true,
     "confirmed": true,
-    "applied": true
+    "applied": false
   },
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "software restart",
     "uptime_s": 34,
-    "node_time": 1797809533,
+    "node_time": 1797812675,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -45,7 +45,7 @@
       "sensor": "learning kept"
     },
     "config_read": {
-      "at": 1797809533,
+      "at": 1797812675,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -58,28 +58,28 @@
       "plmn": "655-01",
       "band": 3,
       "cell": 59607316,
-      "rsrp": -95,
-      "rsrq": -7,
+      "rsrp": -94,
+      "rsrq": -8,
       "sinr": 21
     },
-    "received_at": "2026-12-20T23:32:15.221Z"
+    "received_at": "2026-12-21T00:24:36.568Z"
   },
   "last_recovery": {
     "reason": "link",
-    "up": 87467,
-    "at": 1797809498,
+    "up": 3139,
+    "at": 1797812639,
     "streak": 4,
     "last_code": 720,
     "last_code_name": "",
     "carrier": "lte",
     "rat": "LTE",
     "plmn": "655-01",
-    "band": 1,
-    "cell": 59607327,
-    "pci": 273,
-    "earfcn": 75,
-    "rsrp": -117,
-    "rsrq": -17,
-    "sinr": 11
+    "band": 3,
+    "cell": 59607316,
+    "pci": 299,
+    "earfcn": 1776,
+    "rsrp": -95,
+    "rsrq": -8,
+    "sinr": 21
   }
 }
