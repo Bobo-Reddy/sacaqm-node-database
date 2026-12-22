@@ -35,7 +35,7 @@
     "fw": "v1.3.2",
     "reset_reason": "software restart",
     "uptime_s": 34,
-    "node_time": 1797896603,
+    "node_time": 1797900355,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -45,7 +45,7 @@
       "sensor": "learning kept"
     },
     "config_read": {
-      "at": 1797896603,
+      "at": 1797900355,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -60,14 +60,14 @@
       "cell": 59607316,
       "rsrp": -94,
       "rsrq": -7,
-      "sinr": 21
+      "sinr": 22
     },
-    "received_at": "2026-12-21T23:43:26.188Z"
+    "received_at": "2026-12-22T00:45:57.957Z"
   },
   "last_recovery": {
     "reason": "link",
-    "up": 83926,
-    "at": 1797896567,
+    "up": 3750,
+    "at": 1797900319,
     "streak": 4,
     "last_code": 720,
     "last_code_name": "",
