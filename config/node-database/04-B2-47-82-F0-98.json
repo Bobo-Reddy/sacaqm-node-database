@@ -34,24 +34,19 @@
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "software restart",
-    "uptime_s": 340518,
-    "node_time": 1797976264,
-    "uploads_ok": 929,
+    "uptime_s": 2122,
+    "node_time": 1797983792,
+    "uploads_ok": 1,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 1,
-    "free_heap": 189344,
+    "free_heap": 189568,
     "boot": {
       "sensor": "learning kept"
     },
-    "gaps": {
-      "count": 33,
-      "min_s": 320,
-      "max_s": 750
-    },
-    "last_upload_at": 1797976262,
+    "last_upload_at": 1797983356,
     "config_read": {
-      "at": 1797976263,
+      "at": 1797981704,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -67,15 +62,15 @@
       "band": 1,
       "cell": 59607317,
       "rsrp": -108,
-      "rsrq": -8,
-      "sinr": 16
+      "rsrq": -9,
+      "sinr": 15
     },
-    "received_at": "2026-12-22T21:51:05.988Z"
+    "received_at": "2026-12-22T23:56:34.997Z"
   },
   "last_recovery": {
     "reason": "link",
-    "up": 171694,
-    "at": 1797635733,
+    "up": 345923,
+    "at": 1797981668,
     "streak": 4,
     "last_code": 720,
     "last_code_name": "",
@@ -86,8 +81,8 @@
     "cell": 59607316,
     "pci": 299,
     "earfcn": 1776,
-    "rsrp": -97,
+    "rsrp": -98,
     "rsrq": -8,
-    "sinr": 20
+    "sinr": 22
   }
 }
