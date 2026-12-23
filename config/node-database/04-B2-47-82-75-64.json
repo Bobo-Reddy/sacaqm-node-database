@@ -39,7 +39,7 @@
     "fw": "v1.3.2",
     "reset_reason": "software restart",
     "uptime_s": 34,
-    "node_time": 1797982064,
+    "node_time": 1797984229,
     "uploads_ok": 0,
     "sampling_rate": 320,
     "fail_streak": 0,
@@ -49,7 +49,7 @@
       "sensor": "learning kept"
     },
     "config_read": {
-      "at": 1797982064,
+      "at": 1797984229,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -62,16 +62,16 @@
       "plmn": "655-01",
       "band": 28,
       "cell": 83773723,
-      "rsrp": -75,
-      "rsrq": -6,
-      "sinr": 24
+      "rsrp": -76,
+      "rsrq": -7,
+      "sinr": 23
     },
-    "received_at": "2026-12-22T23:27:47.678Z"
+    "received_at": "2026-12-23T00:03:52.766Z"
   },
   "last_recovery": {
     "reason": "link",
-    "up": 82765,
-    "at": 1797982028,
+    "up": 2163,
+    "at": 1797984193,
     "streak": 4,
     "last_code": 720,
     "last_code_name": "",
@@ -82,7 +82,7 @@
     "cell": 83773723,
     "pci": 34,
     "earfcn": 9360,
-    "rsrp": -78,
+    "rsrp": -77,
     "rsrq": -6,
     "sinr": 22
   }
