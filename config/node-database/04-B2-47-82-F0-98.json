@@ -34,9 +34,9 @@
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "software restart",
-    "uptime_s": 153340,
-    "node_time": 1798740672,
-    "uploads_ok": 465,
+    "uptime_s": 164334,
+    "node_time": 1798751667,
+    "uploads_ok": 498,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 1,
@@ -47,11 +47,11 @@
     "gaps": {
       "count": 33,
       "min_s": 320,
-      "max_s": 745
+      "max_s": 747
     },
-    "last_upload_at": 1798740672,
+    "last_upload_at": 1798751666,
     "config_read": {
-      "at": 1798740035,
+      "at": 1798751667,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -70,7 +70,7 @@
       "rsrq": -8,
       "sinr": 17
     },
-    "received_at": "2026-12-31T18:11:14.602Z"
+    "received_at": "2026-12-31T21:14:29.205Z"
   },
   "last_recovery": {
     "reason": "link",
