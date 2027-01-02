@@ -34,24 +34,24 @@
   "status": {
     "fw": "v1.3.2",
     "reset_reason": "software restart",
-    "uptime_s": 10860,
-    "node_time": 1798860384,
-    "uploads_ok": 29,
+    "uptime_s": 21752,
+    "node_time": 1798871276,
+    "uploads_ok": 63,
     "sampling_rate": 320,
     "fail_streak": 0,
     "recoveries": 1,
-    "free_heap": 189944,
+    "free_heap": 189716,
     "boot": {
       "sensor": "learning kept"
     },
     "gaps": {
-      "count": 28,
+      "count": 34,
       "min_s": 320,
-      "max_s": 751
+      "max_s": 326
     },
-    "last_upload_at": 1798860382,
+    "last_upload_at": 1798871276,
     "config_read": {
-      "at": 1798860384,
+      "at": 1798870957,
       "ok": true,
       "http": 200,
       "via": "worker"
@@ -66,11 +66,11 @@
       "plmn": "655-01",
       "band": 1,
       "cell": 59607317,
-      "rsrp": -103,
-      "rsrq": -7,
-      "sinr": 17
+      "rsrp": -104,
+      "rsrq": -9,
+      "sinr": 18
     },
-    "received_at": "2027-01-02T03:26:27.317Z"
+    "received_at": "2027-01-02T06:27:59.581Z"
   },
   "last_recovery": {
     "reason": "link",
